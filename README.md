@@ -7,7 +7,7 @@ Bachillerato (Technology) student in Vigo, Spain. I want to study Computer Engin
 ## What I've built
  
 ### [ios-sweet](https://github.com/limonetexd/ios-sweet): iOS running on an Android phone (forked)
-A project that swaps Android's Linux kernel for XNU (Apple's kernel) so a Redmi Note 10 Pro can boot iOS. I'm working with AIs on the GPU side (Adreno): We've made 130+ kernel patches built by CI, I flash them to my own phone and measure FPS and temperature after each change (about 36 swaps per second in my latest native-resolution test). Still in progress. Built with AI agents; I flash, test and decide what to try next.
+A project that swaps Android's Linux kernel for XNU (Apple's kernel) so a Redmi Note 10 Pro can boot iOS. I'm working with AIs on the GPU side (Adreno): We've made 160+ kernel patches built by CI, I flash them to my own phone and measure FPS and temperature after each change (about 36 swaps per second in my latest native-resolution test). Still in progress. Built with AI agents; I flash, test and decide what to try next.
  
 ### Home server (Intel NUC + Proxmox)
 - **Home Assistant, Homebridge, Jellyfin:** installed and configured by me, and I use them almost daily.
